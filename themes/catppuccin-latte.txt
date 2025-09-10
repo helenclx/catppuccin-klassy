@@ -1,0 +1,8 @@
+[ButtonColors]
+ButtonOverrideColorsActiveClose={"BackgroundHover":[210,15,57],"BackgroundPress":[70,210,15,57],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[210,15,57],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[210,15,57],"OutlinePress":[210,15,57]}
+ButtonOverrideColorsActiveMaximize={"BackgroundHover":[64,160,43],"BackgroundPress":[70,64,160,43],"IconNormal":[64,160,43],"OutlineHover":[64,160,43],"OutlinePress":[64,160,43]}
+ButtonOverrideColorsActiveMinimize={"BackgroundHover":[223,142,29],"BackgroundPress":[70,223,142,29],"IconNormal":[223,142,29],"OutlineHover":[223,142,29],"OutlinePress":[223,142,29]}
+ButtonOverrideColorsInactiveClose={"BackgroundHover":[60,210,15,57],"BackgroundPress":[45,210,15,57],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,210,15,57],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[60,210,15,57],"OutlinePress":[60,210,15,57]}
+ButtonOverrideColorsInactiveKeepAbove={"IconHover":["TitleBarBackgroundAuto"],"IconPress":["TitleBarBackgroundAuto"]}
+ButtonOverrideColorsInactiveMaximize={"BackgroundHover":[60,64,160,43],"BackgroundPress":[45,64,160,43],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,64,160,43],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[60,64,160,43],"OutlinePress":[60,64,160,43]}
+ButtonOverrideColorsInactiveMinimize={"BackgroundHover":[60,223,142,29],"BackgroundPress":[45,223,142,29],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,223,142,29],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[223,142,29],"OutlinePress":[223,142,29]}

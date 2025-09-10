@@ -1,0 +1,19 @@
+---
+whiskers:
+  version: "^2.5.1"
+  matrix:
+    - flavor
+  filename: "themes/catppuccin-{{ flavor.identifier }}.txt"
+---
+{%- set red_rgb = red.rgb.r ~ ',' ~ red.rgb.g ~ ',' ~ red.rgb.b -%}
+{%- set green_rgb = green.rgb.r ~ ',' ~ green.rgb.g ~ ',' ~ green.rgb.b -%}
+{%- set yellow_rgb = yellow.rgb.r ~ ',' ~ yellow.rgb.g ~ ',' ~ yellow.rgb.b -%}
+
+[ButtonColors]
+ButtonOverrideColorsActiveClose={"BackgroundHover":[{{ red_rgb }}],"BackgroundPress":[70,{{ red_rgb }}],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[{{ red_rgb }}],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[{{ red_rgb }}],"OutlinePress":[{{ red_rgb }}]}
+ButtonOverrideColorsActiveMaximize={"BackgroundHover":[{{ green_rgb }}],"BackgroundPress":[70,{{ green_rgb }}],"IconNormal":[{{ green_rgb }}],"OutlineHover":[{{ green_rgb }}],"OutlinePress":[{{ green_rgb }}]}
+ButtonOverrideColorsActiveMinimize={"BackgroundHover":[{{ yellow_rgb }}],"BackgroundPress":[70,{{ yellow_rgb }}],"IconNormal":[{{ yellow_rgb }}],"OutlineHover":[{{ yellow_rgb }}],"OutlinePress":[{{ yellow_rgb }}]}
+ButtonOverrideColorsInactiveClose={"BackgroundHover":[60,{{ red_rgb }}],"BackgroundPress":[45,{{ red_rgb }}],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,{{ red_rgb }}],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[60,{{ red_rgb }}],"OutlinePress":[60,{{ red_rgb }}]}
+ButtonOverrideColorsInactiveKeepAbove={"IconHover":["TitleBarBackgroundAuto"],"IconPress":["TitleBarBackgroundAuto"]}
+ButtonOverrideColorsInactiveMaximize={"BackgroundHover":[60,{{ green_rgb }}],"BackgroundPress":[45,{{ green_rgb }}],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,{{ green_rgb }}],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[60,{{ green_rgb }}],"OutlinePress":[60,{{ green_rgb }}]}
+ButtonOverrideColorsInactiveMinimize={"BackgroundHover":[60,{{ yellow_rgb }}],"BackgroundPress":[45,{{ yellow_rgb }}],"IconHover":["TitleBarBackgroundAuto"],"IconNormal":[50,{{ yellow_rgb }}],"IconPress":["TitleBarBackgroundAuto"],"OutlineHover":[{{ yellow_rgb }}],"OutlinePress":[{{ yellow_rgb }}]}
